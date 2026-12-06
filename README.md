@@ -41,8 +41,10 @@
 ## AWS Competencies 🏅
 
 <!-- <img src="aws-academy-graduate-aws-academy-cloud-foundations.png" alt="AWS Academy Cloud Foundations badge" width="100"/> -->
-<img src="aws-academy-graduate-cloud-foundations-training-badge.png" alt="AWS Academy Cloud Foundations Training Badge" width="100"/>
-<img src="aws-academy-graduate-generative-ai-foundations-training-badge.png" alt="AWS Academy Cloud Foundations Training Badge" width="100"/>
+<p>
+  <img src="aws-academy-graduate-cloud-foundations-training-badge.png" alt="AWS Academy Cloud Foundations Training Badge" width="100"/>
+  <img src="aws-academy-graduate-generative-ai-foundations-training-badge.png" alt="AWS Academy Generative AI Foundations Training Badge" width="100"/>
+</p>
 
 <!-- ## I'm currently learning... 🧐
 
